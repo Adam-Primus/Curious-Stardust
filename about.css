@@ -1,0 +1,135 @@
+
+body {
+    margin: 0;
+    background-color: #000000;
+    color: #ffffff;
+}
+/*
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-image:
+      radial-gradient(2px 2px at 20px 30px, white, transparent),
+      radial-gradient(2px 2px at 90px 120px, white, transparent),
+      radial-gradient(1px 1px at 150px 60px, #7CC4FF, transparent),
+      radial-gradient(1px 1px at 60px 180px, white, transparent);
+    background-size: 200px 200px;
+    animation: drift 20s linear infinite;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-image:
+      radial-gradient(2px 2px at 40px 60px, white, transparent),
+      radial-gradient(1px 1px at 120px 30px, #cfe3ff, transparent),
+      radial-gradient(2px 2px at 210px 90px, white, transparent),
+      radial-gradient(1px 1px at 260px 200px, #fff1d6, transparent),
+      radial-gradient(1px 1px at 80px 170px, white, transparent),
+      radial-gradient(2px 2px at 170px 250px, #7CC4FF, transparent),
+      radial-gradient(1px 1px at 20px 260px, white, transparent),
+      radial-gradient(1px 1px at 240px 20px, #dbf0fc, transparent),
+      radial-gradient(2px 2px at 140px 130px, #fff1d6, transparent),
+      radial-gradient(1px 1px at 285px 140px, #e1e5ff, transparent);
+    background-size: 300px 300px;
+    animation: twinkle 3s ease-in-out infinite alternate;
+}
+
+@keyframes drift {
+    from { background-position: 0 0; }
+    to   { background-position: 0 -200px; }
+}
+@keyframes twinkle {
+    from { opacity: 0.2; }
+    to   { opacity: 3; }
+}
+*/
+
+/*------------ NAVIGATION --------------*/
+nav {
+    background-color: #14213d;
+    border-radius: 15px;
+    height: 60px;
+    width: 250px;
+    margin: 20px auto;
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+ 
+}
+nav a {
+    color: #e5e5e5;
+    text-decoration: none;
+    border-radius: 15px;
+    font-size: 30px;
+    align-items: center;
+    padding: 13px 34px;
+
+}
+nav a:hover {
+    background-color: #22007c;
+    transition: 0.5s;
+    
+}
+
+
+header h1 {
+    padding: 20px 20px 5px;
+    font-size: 51px;      
+}
+
+#exploring-the-beyond {
+
+}
+#img-a-1 {
+    width: 100% ;
+}
+
+
+
+@media (max-width: 480px) {
+    body{
+        
+    }
+
+    
+    /*------------- Nav BAR -------------------*/
+    nav {
+    background-color: #14213d;
+    border-radius: 15px;
+    height: 60px;
+    width: 250px;
+    margin: 20px auto;
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+ 
+    }
+    nav a {
+        color: #e5e5e5;
+        text-decoration: none;
+        border-radius: 15px;
+        font-size: 30px;
+        align-items: center;
+        padding: 13px 34px;
+
+    }
+    nav a:hover {
+        background-color: #22007c;
+        transition: 0.5s;
+        
+    }
+
+    header h1 {
+    padding: 20px 20px 5px;
+    font-size: 32px;      
+    }
+
+    #img-a-1 {
+    width: 100%;
+    }
+}
