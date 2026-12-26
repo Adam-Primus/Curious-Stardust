@@ -7,7 +7,7 @@ body {
 
 /*------------ NAVIGATION --------------*/
 nav {
-    background-color: #14213d;
+    background-color: #f5f5f5;
     border-radius: 15px;
     height: 60px;
     width: 250px;
@@ -18,7 +18,7 @@ nav {
  
 }
 nav a {
-    color: #e5e5e5;
+    color: black;
     text-decoration: none;
     border-radius: 15px;
     font-size: 30px;
@@ -27,7 +27,7 @@ nav a {
 
 }
 nav a:hover {
-    background-color: #22007c;
+    background-color: #e5e5e5;
     transition: 0.5s;
     
 }
@@ -38,9 +38,7 @@ header h1 {
     font-size: 51px;      
 }
 
-#exploring-the-beyond {
 
-}
 #img-a-1 {
     width: 100% ;
 }
@@ -48,14 +46,12 @@ header h1 {
 
 
 @media (max-width: 480px) {
-    body{
-        
-    }
+
 
     
     /*------------- Nav BAR -------------------*/
     nav {
-    background-color: #14213d;
+    background-color: #f5f5f5;
     border-radius: 15px;
     height: 60px;
     width: 250px;
@@ -66,7 +62,7 @@ header h1 {
  
     }
     nav a {
-        color: #e5e5e5;
+        color: #000000;
         text-decoration: none;
         border-radius: 15px;
         font-size: 30px;
@@ -75,7 +71,7 @@ header h1 {
 
     }
     nav a:hover {
-        background-color: #22007c;
+        background-color: #e5e5e5;
         transition: 0.5s;
         
     }

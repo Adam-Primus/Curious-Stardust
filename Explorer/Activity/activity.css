@@ -1,0 +1,23 @@
+body{
+    margin: 0;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+#lightspeed{
+    border-block: 1px solid  #ffffff;
+}
+
+#distance {
+    width: 100%;
+    accent-color: #22007c;
+    margin: 24px 0 6px;
+    cursor: pointer;    
+}
+
+.wrap { 
+    width: min(var(--wrap), 100% - 40px);
+    margin-inline: auto; 
+}
+
+.block { padding-block: 72px; }

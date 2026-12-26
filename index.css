@@ -62,24 +62,6 @@ main{
     font-size: 40px;
 }
 
-#lightspeed{
-    border-block: 1px solid  #ffffff;
-}
-
-#distance {
-    width: 100%;
-    accent-color: #22007c;
-    margin: 24px 0 6px;
-    cursor: pointer;    
-}
-
-.wrap { 
-    width: min(var(--wrap), 100% - 40px);
-    margin-inline: auto; 
-}
-
-.block { padding-block: 72px; }
-
 
 #todayinspace {
     margin: 20px;
@@ -105,7 +87,7 @@ main{
     background-color: #f5f5f5;
     border-radius: 15px;
     height: 60px;
-    width: 290px;
+    width: 330px;
     margin: 20px auto;
     text-align: center;
     display: flex;
