@@ -4,50 +4,6 @@ body {
     background-color: #000000;
     color: #ffffff;
 }
-/*
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    background-image:
-      radial-gradient(2px 2px at 20px 30px, white, transparent),
-      radial-gradient(2px 2px at 90px 120px, white, transparent),
-      radial-gradient(1px 1px at 150px 60px, #7CC4FF, transparent),
-      radial-gradient(1px 1px at 60px 180px, white, transparent);
-    background-size: 200px 200px;
-    animation: drift 20s linear infinite;
-}
-
-body::after {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    background-image:
-      radial-gradient(2px 2px at 40px 60px, white, transparent),
-      radial-gradient(1px 1px at 120px 30px, #cfe3ff, transparent),
-      radial-gradient(2px 2px at 210px 90px, white, transparent),
-      radial-gradient(1px 1px at 260px 200px, #fff1d6, transparent),
-      radial-gradient(1px 1px at 80px 170px, white, transparent),
-      radial-gradient(2px 2px at 170px 250px, #7CC4FF, transparent),
-      radial-gradient(1px 1px at 20px 260px, white, transparent),
-      radial-gradient(1px 1px at 240px 20px, #dbf0fc, transparent),
-      radial-gradient(2px 2px at 140px 130px, #fff1d6, transparent),
-      radial-gradient(1px 1px at 285px 140px, #e1e5ff, transparent);
-    background-size: 300px 300px;
-    animation: twinkle 3s ease-in-out infinite alternate;
-}
-
-@keyframes drift {
-    from { background-position: 0 0; }
-    to   { background-position: 0 -200px; }
-}
-@keyframes twinkle {
-    from { opacity: 0.2; }
-    to   { opacity: 3; }
-}
-*/
 
 /*------------ NAVIGATION --------------*/
 nav {
